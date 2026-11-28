@@ -1,0 +1,26 @@
+{
+  "name": "project-atlas",
+  "version": "1.0.0",
+  "description": "",
+  "main": "config-demo.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/navaneethaguntha/Project-Atlas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/navaneethaguntha/Project-Atlas/issues"
+  },
+  "homepage": "https://github.com/navaneethaguntha/Project-Atlas#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
